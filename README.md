@@ -2,6 +2,10 @@
 
 # Laravel Go Scanner Guard nginx
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-nginx?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-nginx/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-nginx/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-nginx/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-scanner-guard-nginx?style=flat-square)](LICENSE.md)
+
 nginx denylist sink for [laravel-go-scanner-guard](https://github.com/jeffersongoncalves/laravel-go-scanner-guard). Writes every banned IP and `IPBlocklist` entry as an nginx `deny` line, so banned scanners are rejected by nginx before they reach the app.
 
 ```nginx
